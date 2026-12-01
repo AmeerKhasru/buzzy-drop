@@ -2,6 +2,8 @@
 
 **BuzzyDrop** is a full-stack ride-hailing and on-demand package delivery dispatch platform built with **Node.js, Express, TypeScript, PostgreSQL**, and **React**. It enforces strict ride lifecycle state machines, dual-layer concurrency controls (`FOR UPDATE` row-level locking + optimistic `version` checks), role-based access control (RBAC), and complete audit trails.
 
+- **Live Site:** https://buzzydrop.netlify.app
+- **Backend API:** https://buzzy-drop-api.vercel.app
 ---
 
 ## Key Features
