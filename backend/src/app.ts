@@ -23,6 +23,13 @@ app.get('/health', (_req: Request, res: Response) => {
   });
 });
 
+app.use(
+  cors({
+    origin: ['http://localhost:5173', 'http://127.0.0.1:5173'],
+    credentials: true,
+  })
+);
+
 // API v1 Routes
 app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/drivers', driverRoutes);
