@@ -10,9 +10,9 @@ export const createRideSchema = z.object({
 
 export const updateRideStatusSchema = z.object({
   status: z.enum(['in_transit', 'completed', 'cancelled'], {
-    error: () => ({
+    
       message: "Status must be one of 'in_transit', 'completed', or 'cancelled'",
-    }),
+    
   }),
   version: z.number().int().positive().optional(),
 });
