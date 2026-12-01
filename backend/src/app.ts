@@ -1,6 +1,6 @@
 import express, { Application, Request, Response } from 'express';
 import cors from 'cors';
-// import authRoutes from './modules/auth/auth.routes';
+import authRoutes from './modules/auth/auth.routes';
 // import driverRoutes from './modules/driver/driver.routes';
 // import rideRoutes from './modules/ride/ride.routes';
 // import { errorHandler, notFoundHandler } from './middlewares/error.middleware';
@@ -24,7 +24,7 @@ app.get('/health', (_req: Request, res: Response) => {
 });
 
 // API v1 Routes
-// app.use('/api/v1/auth', authRoutes);
+app.use('/api/v1/auth', authRoutes);
 // app.use('/api/v1/drivers', driverRoutes);
 // app.use('/api/v1/rides', rideRoutes);
 
